@@ -1,0 +1,20 @@
+{
+  "name": "spm_calculator",
+  "package": "spm-calculator",
+  "version": "1.0.0",
+  "title": "مكتبة spm_calculator — مكتبة spm_calculator للغة APL للغة APL",
+  "description": "مكتبة spm_calculator للغة APL. كلمات عربية للغة APL تلف حزمة spm_calculator.",
+  "entry": "spm_calculator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spm-calculator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spm_calculator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spm_calculator"
+}
